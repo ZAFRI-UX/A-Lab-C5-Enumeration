@@ -1,8 +1,8 @@
 # IKB21403 — Vulnerability Analysis
 ## Chapter 5 — Enumeration Lab
 
-**Name:** _(fill in)_
-**Class:** _(fill in)_
+**Name:** _(MUHAMMAD IMRAN ZAFRI BIN MOHD SUHAINI)_
+**Class:** _(L01-B03)_
 
 **Submission date:** 18/12/2026
 **Minimum challenges required:** 10
